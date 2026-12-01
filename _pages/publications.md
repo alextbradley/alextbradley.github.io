@@ -37,7 +37,7 @@ BID Freer, OJ Marsh, **AT Bradley**, HA Fricker
 *In review at Journal of Glaciology*  
 
 #### Published  
-* Modelling the evolution of Thwaites Glacier over the 20th century  
+* [Modelling the evolution of Thwaites Glacier over the 20th century](https://tc.copernicus.org/articles/20/7209/2026/tc-20-7209-2026.pdf)  
 DT Bett, **AT Bradley**, BWJ Miles, CR Williams, PR Holland, RJ Arthern  
  *the Cryosphere, 20, 7209–7236 (2026)*    
 
