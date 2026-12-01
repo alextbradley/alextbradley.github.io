@@ -32,7 +32,7 @@ MC James, TL Edwards, T Matthews, **AT Bradley**, JF O'Neill, and H Zekollari
 16. Grounding zone viscous bumps on Ross Ice Shelf, Antarctica  
 BID Freer, OJ Marsh, **AT Bradley**, HA Fricker  
 *In review at Journal of Glaciology*
-{: reversed="reversed" start="20"}  
+{: reversed="reversed" start="19"}  
 
 #### Published  
 15. [Modelling the evolution of Thwaites Glacier over the 20th century](https://tc.copernicus.org/articles/20/7209/2026/tc-20-7209-2026.pdf)  
