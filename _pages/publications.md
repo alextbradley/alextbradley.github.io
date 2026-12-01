@@ -37,6 +37,10 @@ BID Freer, OJ Marsh, **AT Bradley**, HA Fricker
 *In review at Journal of Glaciology*  
 
 #### Published  
+* Modelling the evolution of Thwaites Glacier over the 20th century  
+DT Bett, **AT Bradley**, BWJ Miles, CR Williams, PR Holland, RJ Arthern  
+ *the Cryosphere, 20, 7209–7236 (2026)*    
+
 * [Science and Indigenous Knowledge: The Hybrid Heuristics of Glacier Grafting and Climate Adaptation in Baltistan, Pakistan](https://www.mdpi.com/2071-1050/18/21/11180)  
 D Mustafa, **AT Bradley**, T Matthews   
 *Sustainability, 18(21), 11180 (2026)*  
