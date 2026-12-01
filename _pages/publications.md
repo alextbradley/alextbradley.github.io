@@ -31,7 +31,8 @@ MC James, TL Edwards, T Matthews, **AT Bradley**, JF O'Neill, and H Zekollari
 
 16. Grounding zone viscous bumps on Ross Ice Shelf, Antarctica  
 BID Freer, OJ Marsh, **AT Bradley**, HA Fricker  
-*In review at Journal of Glaciology*  
+*In review at Journal of Glaciology*
+{: reversed="reversed" start="20"}  
 
 #### Published  
 15. [Modelling the evolution of Thwaites Glacier over the 20th century](https://tc.copernicus.org/articles/20/7209/2026/tc-20-7209-2026.pdf)  
@@ -94,6 +95,8 @@ _Phys. Rev. Fluids 6, 114003 (2021)_  [[preprint](https://arxiv.org/abs/2104.101
 1. [Wettability-independent droplet transport by Bendotaxis](https://doi.org/10.1103/PhysRevLett.122.074503)  
 **AT Bradley**, F Box, IJ Hewitt and D Vella  
 _Phys. Rev. Lett. 122 074503 (2019)_  [[preprint](http://arxiv.org/abs/1809.10923)] [[press](press.md)]
+{: reversed="reversed" start="15"}  
+
 
 
 ### Other
