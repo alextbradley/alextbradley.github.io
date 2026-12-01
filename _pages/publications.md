@@ -16,17 +16,13 @@ Non-specialist articles, many written by science journalists, about some of my r
 
 ### Peer Reviewed Publications
 #### In review/submitted  
-20. Greenland fjord processes have a depth-dependent influence on predicted submarine melt rates  
+19. Greenland fjord processes have a depth-dependent influence on predicted submarine melt rates  
 EF Cameron, TR Cowton, **AT Bradley**, PR Holland  
 *In review at the Cryosphere*  
 
-19. Quantifying the Role of Parametric Uncertainty in Projections of Large-Scale Glacier Change  
+18. Quantifying the Role of Parametric Uncertainty in Projections of Large-Scale Glacier Change  
 MC James, TL Edwards, T Matthews, **AT Bradley**, JF O'Neill, and H Zekollari  
 *In review at The Cryosphere*  
-
-18. Modelling the evolution of Thwaites Glacier over the 20th century  
-DT Bett, **AT Bradley**, BWJ Miles, CR.Williams, PR Holland, RJ Arthern  
- *Accepted for publication in the Cryosphere*  
 
 17. Timescales of ice shelf collapse via crevassing  
 **AT Bradley**, CY Lai, NB Coffey  
@@ -34,7 +30,8 @@ DT Bett, **AT Bradley**, BWJ Miles, CR.Williams, PR Holland, RJ Arthern
 
 16. Grounding zone viscous bumps on Ross Ice Shelf, Antarctica  
 BID Freer, OJ Marsh, **AT Bradley**, HA Fricker  
-*In review at Journal of Glaciology*  
+*In review at Journal of Glaciology*
+{: reversed="reversed" start="19"}
 
 #### Published  
 15. [Modelling the evolution of Thwaites Glacier over the 20th century](https://tc.copernicus.org/articles/20/7209/2026/tc-20-7209-2026.pdf)  
