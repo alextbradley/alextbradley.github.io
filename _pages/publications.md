@@ -94,7 +94,7 @@ _Nature Communications 13, 306 (2022)_
 **AT Bradley**, IJ Hewitt and D Vella  
 _Phys. Rev. Fluids 6, 114003 (2021)_  [[preprint](https://arxiv.org/abs/2104.10115)] (Also highlighted as an editor's suggestion)
 
-* 1) [Wettability-independent droplet transport by Bendotaxis](https://doi.org/10.1103/PhysRevLett.122.074503)  
+1. [Wettability-independent droplet transport by Bendotaxis](https://doi.org/10.1103/PhysRevLett.122.074503)  
 **AT Bradley**, F Box, IJ Hewitt and D Vella  
 _Phys. Rev. Lett. 122 074503 (2019)_  [[preprint](http://arxiv.org/abs/1809.10923)] [[press](press.md)]
 
