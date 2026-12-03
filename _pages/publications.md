@@ -1,24 +1,16 @@
 ---
+title: Publications and Writing
 permalink: /publications/
-title: "Publications"
-classes: wide
-excerpt: "Here is a list of my publications."
-header:
-  image: /assets/headers/header_ocean.jpg
-  teaser: assets/images/unsplash-gallery-image-1-th.jpg
-
-#last_modified_at: 2021-02-05T20:54:41-05:00
-#toc: true
 ---
-A full list of publications can also be found on [Google Scholar](https://scholar.google.com/citations?user=2zVbnAkAAAAJ&hl=en). Note that all of my first author publications are either freely available on preprint servers (arXiv, essoar etc) in their 'accepted' format, which can be found on this page, or are open access. If you don't have access to any article listed here, and would like access, please don't hesitate to [send me an email](mailto:alextbradley@gmail.com).
+A full list of publications can also be found on [Google Scholar](https://scholar.google.com/citations?user=2zVbnAkAAAAJ&hl=en). Note that all of my first-author publications are either freely available on preprint servers (arXiv, essoar etc.) in their 'accepted' format, which can be found on this page, or are open access. If you don't have access to any article listed here, and would like access, please don't hesitate to [send me an email]({{ '/contact/' | relative_url }}).
 
-Non-specialist articles, many written by science journalists, about some of my research can be found [here](press.md). 
+Non-specialist articles, many written by science journalists, about some of my research can be found [here]({{ '/press/' | relative_url }}). 
 
-### Peer Reviewed Publications
-#### In review/submitted  
+## Peer Reviewed Publications
+### In review/submitted  
 19. Greenland fjord processes have a depth-dependent influence on predicted submarine melt rates  
 EF Cameron, TR Cowton, **AT Bradley**, PR Holland  
-*In review at the Cryosphere*  
+*In review at The Cryosphere*  
 
 18. Quantifying the Role of Parametric Uncertainty in Projections of Large-Scale Glacier Change  
 MC James, TL Edwards, T Matthews, **AT Bradley**, JF O'Neill, and H Zekollari  
@@ -34,10 +26,10 @@ BID Freer, OJ Marsh, **AT Bradley**, HA Fricker
 *In review at Journal of Glaciology*
 {: reversed="reversed" start="19"}  
 
-#### Published  
+### Published  
 15. [Modelling the evolution of Thwaites Glacier over the 20th century](https://tc.copernicus.org/articles/20/7209/2026/tc-20-7209-2026.pdf)  
 DT Bett, **AT Bradley**, BWJ Miles, CR Williams, PR Holland, RJ Arthern  
-*the Cryosphere, 20, 7209–7236 (2026)*    
+*The Cryosphere, 20, 7209–7236 (2026)*    
 
 14. [Science and Indigenous Knowledge: The Hybrid Heuristics of Glacier Grafting and Climate Adaptation in Baltistan, Pakistan](https://www.mdpi.com/2071-1050/18/21/11180)  
 D Mustafa, **AT Bradley**, T Matthews   
@@ -49,11 +41,11 @@ CR Williams, M Trevers, S Sun, PR Holland, DT Bett, RJ Arthern and **AT Bradley*
 
 12. [Detection and attribution of the role of anthropogenic climate change in industrial-era retreat of the Pine Island Glacier](https://tc.copernicus.org/articles/20/3443/2026/)  
 **AT Bradley**, DT Bett, CR Williams, RJ Arthern, PR Holland, J Byrne, TL Edwards, M Adhikari  
-*The Cryosphere, 20, 3443–3465 (2026)* (Also selected as a highlight article) [[press](press.md)]  
+*The Cryosphere, 20, 3443–3465 (2026)* (Also selected as a highlight article) [[press]({{ '/press/' | relative_url }})]  
 
 11. [Tipping point behaviour of submarine melting in ice-sheet grounding zones](https://www.nature.com/articles/s41561-024-01465-7)  
 **AT Bradley**, IJ Hewitt  
-*Nature Geoscience, 17, 631–637 (2024)* [[press](press.md)]
+*Nature Geoscience, 17, 631–637 (2024)* [[press]({{ '/press/' | relative_url }})]
    
 
 10. [Coupled ice/ocean interactions during the future retreat of West Antarctic ice streams](https://tc.copernicus.org/articles/18/2653/2024/tc-18-2653-2024.html)  
@@ -78,7 +70,7 @@ DT Bett, **AT Bradley**, CR Williams, PR Holland, RJ Arthern, and DN Goldberg
 
 5. [The influence of Pine Island Ice Shelf calving on melting](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022JC018621)  
 **AT Bradley**, D Bett, P Dutrieux, J De Rydt and P Holland  
-_Journal of Geophysical Research: Oceans, 127 (2022)_  [[preprint](https://essopenarchive.org/doi/full/10.1002/essoar.10510805.1)] [[press](press.md)]
+_Journal of Geophysical Research: Oceans, 127 (2022)_  [[preprint](https://essopenarchive.org/doi/full/10.1002/essoar.10510805.1)] [[press]({{ '/press/' | relative_url }})]
 
 4.  [Asymptotic analysis of subglacial plumes in stratified environments](https://royalsocietypublishing.org/doi/10.1098/rspa.2021.0846)  
 **AT Bradley**, CR Williams, A Jenkins and R Arthern  
@@ -94,16 +86,26 @@ _Phys. Rev. Fluids 6, 114003 (2021)_  [[preprint](https://arxiv.org/abs/2104.101
 
 1. [Wettability-independent droplet transport by Bendotaxis](https://doi.org/10.1103/PhysRevLett.122.074503)  
 **AT Bradley**, F Box, IJ Hewitt and D Vella  
-_Phys. Rev. Lett. 122 074503 (2019)_  [[preprint](http://arxiv.org/abs/1809.10923)] [[press](press.md)]
+_Phys. Rev. Lett. 122 074503 (2019)_  [[preprint](http://arxiv.org/abs/1809.10923)] [[press]({{ '/press/' | relative_url }})]
 {: reversed="reversed" start="15"}  
 
 
 
-### Other
+## Theses
 * [Droplet Transport by Bendotaxis](https://ora.ox.ac.uk/objects/uuid:8ed6f6b0-a809-4b3b-986e-c990f75b4f7f)  
 **AT Bradley**  
 _PhD Thesis, University of Oxford (2020)_  [[ORA Record](https://ora.ox.ac.uk/objects/uuid:8ed6f6b0-a809-4b3b-986e-c990f75b4f7f)]
 
 * [Marine Ice Sheet Instabilities](https://www.dropbox.com/s/m92l444url7w8ed/619763.pdf?dl=0)  
-**A. T. Bradley**  
+**AT Bradley**  
 _Masters Thesis, University of Oxford (2016)_
+
+## Other Writing
+* [Climate change has caused one-fifth of Pine Island glacier retreat](https://www.carbonbrief.org/guest-post-climate-change-has-caused-one-fifth-of-pine-island-glacier-retreat)  
+_Carbon Brief guest post_
+* [The critical role of ‘grounding zones’ in the retreat of Earth’s ice sheets](https://www.carbonbrief.org/guest-post-the-critical-role-of-grounding-zones-in-the-retreat-of-earths-ice-sheets)  
+_Carbon Brief guest post_
+* [Cryoscientist life stories: Experiences of an ‘office glaciologist’](https://blogs.egu.eu/divisions/cr/2024/08/29/cryoscientist-life-stories-experiences-of-an-office-glaciologist/)  
+_EGU Cryospheric Sciences blog_
+* [Bendotaxis - when droplets are self-propelled in response to bending](https://www.maths.ox.ac.uk/node/31816)
+* [Baromorphs: Shape Shifting by Inflating](https://softbites.org/2020/02/06/baromorphs-shape-shifting-by-inflating/)

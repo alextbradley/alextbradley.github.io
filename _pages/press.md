@@ -1,19 +1,21 @@
 ---
+title: Press
 permalink: /press/
-title: "Press"
-header:
-  image: /assets/headers/header_Knoydart.jpg
-  teaser: assets/images/unsplash-gallery-image-1-th.jpg
-
-classes: wide
-
-#last_modified_at: 2021-02-05T20:54:41-05:00
 ---
-
 Below you will find links to non-specialist articles, many written by science journalists, about some of my research.
 
+## Detection and attribution of the role of anthropogenic climate change in industrial-era retreat of the Pine Island Glacier
+
+[King's College London press release](https://www.kcl.ac.uk/news/human-activity-has-driven-retreat-of-antarcticas-fastest-melting-glacier)  
+[BAS press release](https://www.bas.ac.uk/news/human-activity-has-driven-retreat-of-one-of-antarcticas-most-important-glaciers/)  
+[phys.org](https://phys.org/news/2026-06-human-driven-retreat-antarctica-fastest.html)  
+[earth.com](https://www.earth.com/news/pine-island-glacier-retreat-directly-linked-to-climate-change/)  
+[Environment+Energy Leader](https://environmentenergyleader.com/stories/first-study-links-human-activity-to-antarctic-glacier-retreat,131568)  
+[theweather.net](https://www.theweather.net/news/trending/human-activity-has-caused-the-retreat-of-antarctica-s-fastest-melting-glacier.html)  
+
+
 ## Tipping point behaviour of submarine melting in ice-sheet grounding zones
-A full list of press articles can be found on [altmetric](https://nature.altmetric.com/details/164834510), below are listed a selection.
+A full list of press articles can be found on [altmetric](https://nature.altmetric.com/details/164834510). A selection is listed below.
 
 [The Guardian](https://www.theguardian.com/environment/article/2024/jun/25/newly-identified-tipping-point-for-ice-sheets-could-mean-greater-sea-level-rise?CMP=share_btn_url)  
 [CNN](https://edition.cnn.com/2024/06/25/climate/antarctic-ice-sheet-tipping-point-sea-level-rise-climate-intl/index.html)  
@@ -29,11 +31,11 @@ A full list of press articles can be found on [altmetric](https://nature.altmetr
 
 [BAS press release](https://www.bas.ac.uk/media-post/scientists-expose-vulnerabilities-of-critical-antarctic-ice-shelf/)  
 [Daily Mail](https://www.dailymail.co.uk/sciencetech/article-11234783/Pine-Island-Glacier-vulnerable-thought-cause-sea-levels-rise-1-6ft.html)  
-[eos](https://eos.org/research-spotlights/melting-below-the-pine-island-ice-shelf-minds-the-gap)  
+[Eos](https://eos.org/research-spotlights/melting-below-the-pine-island-ice-shelf-minds-the-gap)  
 [phys.org](https://phys.org/news/2022-09-scientists-expose-vulnerabilities-critical-antarctic.html)  
 [earth.com](https://www.earth.com/news/pine-island-ice-sheet-is-more-vulnerable-than-previously-thought/)  
-[BGR](https://www.newsbreak.com/news/2758494395476/scary-study-warns-sea-level-could-rise-by-1-6-feet-if-this-ice-shelf-melts)  
-[Newsbreak](https://bgr.com/science/scary-study-warns-sea-level-could-rise-by-1-6-feet-if-this-ice-shelf-melts/)  
+[BGR](https://bgr.com/science/scary-study-warns-sea-level-could-rise-by-1-6-feet-if-this-ice-shelf-melts/)  
+[Newsbreak](https://www.newsbreak.com/news/2758494395476/scary-study-warns-sea-level-could-rise-by-1-6-feet-if-this-ice-shelf-melts)  
 
 
 ## Wettability-independent droplet transport by Bendotaxis
@@ -43,4 +45,4 @@ A full list of press articles can be found on [altmetric](https://nature.altmetr
 [Wissenschaft aktuell](https://www.wissenschaft-aktuell.de/artikel/Autark_rinnende_Tropfen_1771015590677.html)   
 [Welt der Physik](https://www.weltderphysik.de/gebiet/materie/nachrichten/2019/wie-sich-tropfen-selbst-antreiben/)  
 [Physics](https://physics.aps.org/articles/v12/18)  
-[FYFD](https://fyfluiddynamics.com/2019/03/microfluidic-devices-such-as-those-used-by/)  
+[FYFD](https://fyfluiddynamics.com/2019/03/microfluidic-devices-such-as-those-used-by/)

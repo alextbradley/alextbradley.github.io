@@ -1,0 +1,7 @@
+{% assign main = "research|Research,publications|Publications and Writing,talks|Talks,teaching|Teaching,press|Press,people|People" | split: "," %}
+{% assign more = "about|About,contact|Contact" | split: "," %}
+<ul>{% for i in main %}{% assign p = i | split: "|" %}{% capture u %}/{{ p[0] }}/{% endcapture %}
+<li><a href="{{ u | relative_url }}"{% if page.url == u %} aria-current="page"{% endif %}>{{ p[1] }}</a></li>{% endfor %}</ul>
+<hr>
+<ul>{% for i in more %}{% assign p = i | split: "|" %}{% capture u %}/{{ p[0] }}/{% endcapture %}
+<li><a href="{{ u | relative_url }}"{% if page.url == u %} aria-current="page"{% endif %}>{{ p[1] }}</a></li>{% endfor %}</ul>

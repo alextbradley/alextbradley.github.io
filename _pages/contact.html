@@ -1,0 +1,38 @@
+---
+title: Contact
+permalink: /contact/
+---
+<div class="contact-info">
+<p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+<p>Bush House North East Wing<br>30 Aldwych<br>London WC2B 4BG</p>
+<p><a href="https://scholar.google.com/citations?user=2zVbnAkAAAAJ&amp;hl=en">Google Scholar</a><br>
+<a href="https://github.com/alextbradley">GitHub</a><br>
+<a href="https://orcid.org/0000-0001-8381-5317">ORCID</a></p>
+</div>
+<form class="panel" id="contact" action="{% if site.contact_form_url != '' %}{{ site.contact_form_url }}{% else %}mailto:{{ site.email }}{% endif %}" method="post">
+<div class="row"><span>To:</span> {{ site.title }}</div>
+<div class="row"><label for="from">From:</label><input id="from" name="email" type="email" required autocomplete="email" placeholder="Enter your email address"></div>
+<div class="row message"><label for="msg">Message:</label><textarea id="msg" name="message" required></textarea></div>
+<p class="status" role="status"></p>
+<div class="buttons"><button type="submit">Send Email</button><a href="{{ '/' | relative_url }}">Cancel</a></div>
+</form>
+<script>
+(function () {
+  var form = document.getElementById('contact');
+  var status = form.querySelector('.status');
+  var service = {{ site.contact_form_url | jsonify }};
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!service) {
+      var body = form.message.value + '\n\nFrom: ' + form.email.value;
+      location.href = 'mailto:{{ site.email }}?subject=' + encodeURIComponent('Message from your website') + '&body=' + encodeURIComponent(body);
+      status.textContent = 'Your email app should open. Press send there to finish.';
+      return;
+    }
+    status.textContent = 'Sending…';
+    fetch(service, {method: 'POST', body: new FormData(form), headers: {Accept: 'application/json'}})
+      .then(function (r) { if (!r.ok) throw 0; form.reset(); status.textContent = 'Thanks, your message has been sent.'; })
+      .catch(function () { status.textContent = 'That did not send. Please email {{ site.email }} instead.'; });
+  });
+})();
+</script>
