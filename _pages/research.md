@@ -15,7 +15,7 @@ The image above shows distributions of sea level rise at time slices in the futu
 
 ### Publications
 * Bradley, A.T., Bett, D.T., Holland, P.R., Williams, C.R., Arthern, R.J. and De Rydt, J., 2024. [A framework for estimating the anthropogenic part of Antarctica’s sea level contribution in a synthetic setting](https://www.nature.com/articles/s43247-024-01287-w). Communications Earth & Environment, 5(1), p.121  
-* Bradley, A.T., Bett, D.T., Williams, C.R., Arthern, R.J., Holland, P.R., Byrne, J., Edwards, T.L. Quantifying and attributing the role of anthropogenic climate change in industrial-era retreat of the Pine Island Glacier. Submitted to The Cryosphere
+* Bradley, A.T., Bett, D.T., Williams, C.R., Arthern, R.J., Holland, P.R., Byrne, J., Edwards, T.L. and Adhikari, M., 2026. [Detection and attribution of the role of anthropogenic climate change in industrial-era retreat of Pine Island Glacier](https://tc.copernicus.org/articles/20/3443/2026/). The Cryosphere, 20(6), pp.3443-3465.
 
 ## Understanding ice sheet processes
 Why are some glaciers and ice sheets shrinking faster than others? Why do ice sheet models underpredict recent rates of retreat? Could ice sheets pass tipping points, in which they retreat irreversibly? In order to answer these questions (and more!) we need to better understand the processes driving their retreat.

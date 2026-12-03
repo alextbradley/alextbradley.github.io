@@ -43,7 +43,7 @@ CR Williams, M Trevers, S Sun, PR Holland, DT Bett, RJ Arthern and **AT Bradley*
 **AT Bradley**, DT Bett, CR Williams, RJ Arthern, PR Holland, J Byrne, TL Edwards, M Adhikari  
 *The Cryosphere, 20, 3443–3465 (2026)* (Also selected as a highlight article) [[press]({{ '/press/' | relative_url }})]  
 
-11. [Tipping point behaviour of submarine melting in ice-sheet grounding zones](https://www.nature.com/articles/s41561-024-01465-7)  
+11. [Tipping point in ice-sheet grounding-zone melting due to ocean water intrusion](https://www.nature.com/articles/s41561-024-01465-7)  
 **AT Bradley**, IJ Hewitt  
 *Nature Geoscience, 17, 631–637 (2024)* [[press]({{ '/press/' | relative_url }})]
    
@@ -58,7 +58,7 @@ DT Bett, **AT Bradley**, CR Williams, PR Holland, RJ Arthern, and DN Goldberg
 
 8. [A framework for estimating the anthropogenic part of Antarctica’s sea level contribution in a synthetic setting](https://www.nature.com/articles/s43247-024-01287-w)  
 **AT Bradley**, DT Bett, PR Holland, CR Williams, RJ Arthern, J De Rydt  
-*Nature Communications Earth and Environment, 5(121) (2024)* [[preprint](https://eartharxiv.org/repository/view/5549/)]  
+*Communications Earth & Environment, 5(121) (2024)* [[preprint](https://eartharxiv.org/repository/view/5549/)]  
 
 7. [The ice-dynamic and melting response of Pine Island Ice Shelf to calving](https://www.cambridge.org/core/journals/annals-of-glaciology/article/ice-dynamic-and-melting-response-of-pine-island-ice-shelf-to-calving/46ABBC366EA9B8312ADD0A43DA24B1A6)  
 **AT Bradley**, D Bett, P Dutrieux, J De Rydt and PR Holland  

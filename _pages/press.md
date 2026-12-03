@@ -14,7 +14,7 @@ Below you will find links to non-specialist articles, many written by science jo
 [theweather.net](https://www.theweather.net/news/trending/human-activity-has-caused-the-retreat-of-antarctica-s-fastest-melting-glacier.html)  
 
 
-## Tipping point behaviour of submarine melting in ice-sheet grounding zones
+## Tipping point in ice-sheet grounding-zone melting due to ocean water intrusion
 A full list of press articles can be found on [altmetric](https://nature.altmetric.com/details/164834510). A selection is listed below.
 
 [The Guardian](https://www.theguardian.com/environment/article/2024/jun/25/newly-identified-tipping-point-for-ice-sheets-could-mean-greater-sea-level-rise?CMP=share_btn_url)  
