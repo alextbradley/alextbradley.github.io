@@ -10,6 +10,7 @@ baseurl: ""
 contact_form_url: ""
 
 include: [_pages]
+exclude: ["*.docx", Gemfile, Gemfile.lock]
 markdown: kramdown
 defaults:
   - scope: {path: ""}

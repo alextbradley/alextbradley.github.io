@@ -2,7 +2,7 @@
 title: About
 permalink: /about/
 ---
-![Alex Bradley]({{ '/assets/images/headphoto.jpg' | relative_url }})
+![Alex Bradley]({{ '/assets/images/headphoto.jpg' | relative_url }}){: .narrow}
 
 ## Addresses
 
