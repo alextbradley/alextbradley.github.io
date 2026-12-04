@@ -9,6 +9,15 @@ baseurl: ""
 # and paste its address here, like https://formspree.io/f/abcdwxyz
 contact_form_url: ""
 
+# Links shown as small icons in the menu.
+# Leave one empty ("") to hide its icon.
+links:
+  github: https://github.com/alextbradley
+  scholar: https://scholar.google.com/citations?user=2zVbnAkAAAAJ&hl=en
+  orcid: https://orcid.org/0000-0001-8381-5317
+  linkedin: https://www.linkedin.com/in/alex-bradley-a956142b4/
+  kings: https://www.kcl.ac.uk/people/alex-bradley
+
 include: [_pages]
 exclude: ["*.docx", Gemfile, Gemfile.lock]
 markdown: kramdown
