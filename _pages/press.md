@@ -4,6 +4,15 @@ permalink: /press/
 ---
 Below you will find links to non-specialist articles, many written by science journalists, about some of my research.
 
+## Mass loss from Thwaites Glacier continues even without ocean melting
+
+[BAS press release](https://www.bas.ac.uk/news/thwaites-glacier-will-keep-losing-ice-even-if-oceans-cool/)  
+[New Scientist](https://www.newscientist.com/article/2594246-antarcticas-doomsday-glacier-will-keep-melting-even-if-oceans-cool/)  
+[Euronews](https://www.euronews.com/2026/10/16/doomsday-glacier-will-keep-melting-even-if-oceans-cool-heres-why-cutting-emissions-still-m)  
+[Al Jazeera](https://www.aljazeera.com/news/2026/10/17/senegal-sized-antarctic-glacier-melting-faster-than-thought-why-it-matters)  
+[Interesting Engineering](https://interestingengineering.com/science/doomsday-glacier-retreat-hard-to-reverse)  
+
+
 ## Detection and attribution of the role of anthropogenic climate change in industrial-era retreat of the Pine Island Glacier
 
 [King's College London press release](https://www.kcl.ac.uk/news/human-activity-has-driven-retreat-of-antarcticas-fastest-melting-glacier)  

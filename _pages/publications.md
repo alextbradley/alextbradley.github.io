@@ -37,7 +37,7 @@ D Mustafa, **AT Bradley**, T Matthews
 
 13. [Mass loss from Thwaites Glacier continues even without ocean melting](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122843?af=R)   
 CR Williams, M Trevers, S Sun, PR Holland, DT Bett, RJ Arthern and **AT Bradley**  
-*Geophysical Research Letters, 53, e2026GL122843 (2026)*  
+*Geophysical Research Letters, 53, e2026GL122843 (2026)* [[press]({{ '/press/' | relative_url }})]  
 
 12. [Detection and attribution of the role of anthropogenic climate change in industrial-era retreat of the Pine Island Glacier](https://tc.copernicus.org/articles/20/3443/2026/)  
 **AT Bradley**, DT Bett, CR Williams, RJ Arthern, PR Holland, J Byrne, TL Edwards, M Adhikari  
